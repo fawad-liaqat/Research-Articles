@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
   <title>Tokenized Remittances: A Feasibility Framework for Pakistani Diaspora Investment | Fawad Liaqat</title>
   <meta name="description" content="Regulatory, sizing and technical analysis of tokenized remittance investment products for Pakistani diaspora capital. Covers FY26 remittances and the Virtual Assets Act 2026.">
   <meta name="author" content="Fawad Liaqat">
@@ -10,6 +11,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
   <style>
+    /* The page has one light design. "only" keeps a browser's own dark mode from recolouring it. */
+    :root { color-scheme: light; color-scheme: only light; }
     :root {
       --heading:       #0d0d0d;
       --text:          #2a2a2a;
@@ -28,7 +31,7 @@
     html { font-size: 16px; -webkit-font-smoothing: antialiased; scroll-behavior: smooth; }
     body { font-family: 'Inter', -apple-system, sans-serif; color: var(--text); background: var(--bg); line-height: 1.6; }
 
-    .nav { position: sticky; top: 0; z-index: 200; background: rgba(255,255,255,0.95); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border-light); }
+    .nav { position: sticky; top: 0; z-index: 200; background: rgba(255,255,255,0.95); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border-light); }
     .nav-inner { max-width: 1080px; margin: 0 auto; padding: 0 2rem; display: flex; align-items: center; justify-content: space-between; height: 54px; }
     .nav-brand { font-weight: 700; font-size: 0.875rem; color: var(--heading); text-decoration: none; }
     .nav-links { display: flex; gap: 0; list-style: none; }

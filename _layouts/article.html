@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
   <title>{{ page.title }} | Fawad Liaqat, Research</title>
   <meta name="description" content="{{ page.description }}">
   <meta property="og:title" content="{{ page.title }}">
@@ -12,6 +13,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
   <style>
+    /* The page has one light design. "only" keeps a browser's own dark mode from recolouring it. */
+    :root { color-scheme: light; color-scheme: only light; }
     :root {
       --accent:       {{ page.accent | default: '#1e3a5f' }};
       --accent-dark:  {{ page.accent_dark | default: '#0f1e30' }};
