@@ -1,4 +1,4 @@
-# Jekyll Configuration — Research Articles
+# Jekyll configuration: Research Articles
 # GitHub Pages: https://fawad-liaqat.github.io/Research-Articles/
 
 # ── Site Identity ──────────────────────────────────────────
@@ -11,11 +11,11 @@ email:       "fawadliaqat666@gmail.com"
 url:         "https://fawad-liaqat.github.io"
 baseurl:     "/Research-Articles"
 
-# ── Portfolio link (update this once you have your URL) ────
+# ── Portfolio link ─────────────────────────────────────────
 portfolio_url: "https://fawad-liaqat.netlify.app/"
 
 # ── Build Settings ─────────────────────────────────────────
-# No external theme — custom layouts in _layouts/ are used
+# No external theme: custom layouts in _layouts/ are used
 markdown:    kramdown
 highlighter: rouge
 
